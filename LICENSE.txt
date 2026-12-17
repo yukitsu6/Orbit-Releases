@@ -1,0 +1,14 @@
+Orbit 利用許諾 / Orbit license
+Copyright © 2026 Orbit contributors
+
+Orbit の権利者は、本条件に従い、利用者が Orbit を無償で使用することを許諾します。自分で使用するために必要なダウンロード、展開、実行、バックアップを含みます。ソースコードを正当に取得した場合は、自分で使用するために変更せずビルドできます。
+
+法令上制限できない場合を除き、権利者の事前の許可なく、Orbit の全部または一部を改変、再配布することはできません。無償での再配布や改変版の配布も含みます。その他の権利は権利者に留保されます。
+
+この条件は Orbit 独自のコード、資料、ロゴ等に適用されます。第三者のソフトウェアや素材には各権利者の条件が適用され、そこで認められた権利を本条件は制限しません。外部サービスの利用権や料金は含まれません。
+
+The rights holders permit use of Orbit free of charge under these terms. This includes downloading, extracting, running and backing up Orbit as needed for your own use. If you lawfully obtain the source, you may build it unmodified for your own use.
+
+Except where applicable law does not allow such restrictions, you may not modify or redistribute Orbit in whole or in part without prior permission from the rights holders. This includes free redistribution and distribution of modified versions. All other rights are reserved.
+
+These terms cover Orbit's original code, documentation and artwork. Third-party software and materials are subject to their own terms. Nothing here limits rights granted by third-party licenses. Access rights to external services and their fees are not included.
